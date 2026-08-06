@@ -1,28 +1,28 @@
 // lib/utils.ts
 import { type ClassValue, clsx } from 'clsx'
 import { twMerge } from 'tailwind-merge'
-import type { Variants } from 'framer-motion'
+import type { Variants } from 'motion/react'
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
-export const fadeUpVariants: Variants = {
+export const fadeUpVariants = {
   hidden: { opacity: 0, y: 20 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: 'easeOut' } },
-}
+  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: 'easeOut' as const } },
+} satisfies Variants
 
-export const fadeLeftVariants: Variants = {
+export const fadeLeftVariants = {
   hidden: { opacity: 0, x: -30 },
-  visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: 'easeOut' } },
-}
+  visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: 'easeOut' as const } },
+} satisfies Variants
 
-export const fadeRightVariants: Variants = {
+export const fadeRightVariants = {
   hidden: { opacity: 0, x: 30 },
-  visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: 'easeOut' } },
-}
+  visible: { opacity: 1, x: 0, transition: { duration: 0.6, ease: 'easeOut' as const } },
+} satisfies Variants
 
-export const staggerContainerVariants: Variants = {
+export const staggerContainerVariants = {
   hidden: { opacity: 0 },
   visible: {
     opacity: 1,
@@ -31,12 +31,12 @@ export const staggerContainerVariants: Variants = {
       delayChildren: 0.2,
     },
   },
-}
+} satisfies Variants
 
-export const zoomInVariants: Variants = {
+export const zoomInVariants = {
   hidden: { opacity: 0, scale: 0.9 },
-  visible: { opacity: 1, scale: 1, transition: { duration: 0.6, ease: 'easeOut' } },
-}
+  visible: { opacity: 1, scale: 1, transition: { duration: 0.6, ease: 'easeOut' as const } },
+} satisfies Variants
 
 export const formatPhoneNumber = (phone: string) => {
   const cleaned = phone.replace(/\D/g, '')
