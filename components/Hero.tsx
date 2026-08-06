@@ -36,7 +36,7 @@ export default function Hero() {
       </div>
 
       <div className="container-custom relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+        <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
           {/* Left Content */}
           <motion.div
             initial="hidden"
@@ -52,7 +52,7 @@ export default function Hero() {
               Trusted Technology Partner
             </div>
 
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight">
               Professional{' '}
               <span className="gradient-text">Telecommunication</span>
               <br />
@@ -114,7 +114,7 @@ export default function Hero() {
             initial="hidden"
             animate="visible"
             variants={fadeRightVariants}
-            className="relative flex justify-center items-center"
+            className="relative flex justify-center items-center mt-8 lg:mt-0 lg:pl-6"
           >
             <div className="relative w-full max-w-lg aspect-square">
               <div className="absolute inset-0 bg-gradient-to-br from-primary/10 to-secondary/10 rounded-3xl -rotate-6" />
