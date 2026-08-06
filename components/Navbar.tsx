@@ -88,7 +88,7 @@ export default function Navbar() {
               priority
             />
           </div>
-          <span className="text-sm md:text-base font-bold text-primary hidden sm:block">
+          <span className="text-sm md:text-base font-bold text-primary  sm:block">
             B FOR BEST
           </span>
         </Link>
@@ -172,3 +172,5 @@ export default function Navbar() {
     </header>
   )
 }
+
+
