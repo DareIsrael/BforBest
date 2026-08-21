@@ -122,8 +122,8 @@ export default function Contact() {
                     {/* <a href="mailto:b4best21@yahoo.com" className="text-gray-600 hover:text-primary transition-colors block">
                       b4best21@yahoo.com
                     </a> */}
-                    <a href="mailto:contact@bforbest.com" className="text-gray-600 hover:text-primary transition-colors block">
-                      contact@bforbest.com
+                    <a href="mailto:contact@bforbest.com.ng" className="text-gray-600 hover:text-primary transition-colors block">
+                      contact@bforbest.com.ng
                     </a>
                   </div>
                 </div>

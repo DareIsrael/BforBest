@@ -135,8 +135,8 @@ export default function Footer() {
                   <a href="mailto:b4best21@yahoo.com" className="block hover:text-white transition-colors">
                     b4best21@yahoo.com
                   </a>
-                  <a href="mailto:contact@bforbest.com" className="block hover:text-white transition-colors">
-                    contact@bforbest.com
+                  <a href="mailto:contact@bforbest.com.ng" className="block hover:text-white transition-colors">
+                    contact@bforbest.com.ng
                   </a>
                 </div>
               </li>

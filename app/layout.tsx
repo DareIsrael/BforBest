@@ -88,7 +88,7 @@ export default function RootLayout({
     description: 'Professional telecommunication, CCTV security systems, networking, DSTV installations, computer hardware & software solutions, PABX intercom systems, electrical appliances, repairs, and maintenance in Ilorin, Kwara State, Nigeria.',
     url: 'https://bforbest.com',
     telephone: '+2348035112404',
-    email: 'contact@bforbest.com',
+    email: 'contact@bforbest.com.ng',
     address: {
       '@type': 'PostalAddress',
       streetAddress: 'No. 43 Ibrahim Taiwo Road',
